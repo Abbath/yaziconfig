@@ -1,0 +1,5 @@
+[mgr]
+append_keymap = [
+  {on = "<C-q>", run = "plugin strange -- --mode=dir"},
+  {on = "<C-Q>", run = "plugin strange -- --mode=file"}
+]
